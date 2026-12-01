@@ -94,7 +94,7 @@ function VendorDetail() {
             <tbody>
               {data.documents.map((d) => (
                 <tr key={d.id} data-doc={d.docNo} className="h-[var(--row-height)] border-b border-rule-soft">
-                  <td className="num px-2.5 font-semibold">
+                  <td className="num px-2.5 text-left font-semibold">
                     <Link href={`/documents/${d.id}`} className="underline underline-offset-[3px] hover:text-action">
                       {d.docNo}
                     </Link>

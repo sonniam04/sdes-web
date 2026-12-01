@@ -71,7 +71,7 @@ function Approvals() {
             <tbody>
               {rows.map((r) => (
                 <tr key={r.id} data-doc={r.docNo} className="h-[var(--row-height)] border-b border-rule-soft">
-                  <td className="num px-2.5 font-semibold">
+                  <td className="num px-2.5 text-left font-semibold">
                     <Link href={`/documents/${r.id}`} className="underline underline-offset-[3px] hover:text-action">
                       {r.docNo}
                     </Link>
